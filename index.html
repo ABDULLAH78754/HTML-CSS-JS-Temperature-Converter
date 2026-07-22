@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter prototype</title>
+    <link rel="stylesheet" href="stylesheet_ix.css">
+    <script src="index.js" defer></script>
+
+</head>
+<body>
+    <header id ="header-main">
+        <div>
+            <h1 id="h-1">Temperature conveter</h1>
+        </div>
+    </header>
+    <main>
+
+        <section id="In">
+            <form>
+                <label for="temperature">Temperature: </label>
+                <input type="number" step="any" id="temperature">
+                <br>
+                <input type="radio" id="celsius" name="unit" class="r">
+                <label for="celsius" class="r">Celsius => Fahrenheit</label>
+                <br>
+
+                <input type="radio" id="Fahrenheit" name="unit" class="r">
+                <label for="Fahrenheit" class="r">Fahrenheit => Celsius</label><br>
+
+                <button type="reset" class="b" id="b-1">Reset</button>
+                <button type="button" onclick="convert()" class="b" id="b-2" >Convert</button>
+                <div id="re"><p id="result">result will show hear</p></div>
+                
+            </form>
+        </section>
+    </main>
+</body>
+</html>
