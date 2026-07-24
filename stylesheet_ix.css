@@ -58,7 +58,9 @@ form{
     height: 40px;
     margin-left: 25px;
     margin-top: 5px;
-    padding: 10px 25px;
+    text-align: center;
+    text-decoration: double;
+    padding-top: 10px;
     background-color: #898989;
     color: #ffffff;
 }

@@ -20,10 +20,10 @@ function convert(){
     }
     else if (c_f.checked){
         Fahrenheit = (temp * 9/5) + 32;
-        result.textContent = `${Fahrenheit.toFixed(2)} °F`;
+        result.textContent = `${temp.toFixed(2)} °C = ${Fahrenheit.toFixed(2)} °F`;
     }
     else if (c_c.checked){
         Celsius = (temp - 32) * 5/9;
-        result.textContent = `${Celsius.toFixed(2)} °C`;
+        result.textContent = `${temp.toFixed(2)} °F = ${Celsius.toFixed(2)} °C`;
     }
 }
